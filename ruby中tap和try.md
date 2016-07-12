@@ -1,0 +1,1 @@
+[Rails 技巧之 tap & try](https://ruby-china.org/topics/5348)
