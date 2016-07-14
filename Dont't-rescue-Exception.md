@@ -1,0 +1,1 @@
+[捕获异常不要放太大的范围 会出事](http://stackoverflow.com/questions/10048173/why-is-it-bad-style-to-rescue-exception-e-in-ruby)
