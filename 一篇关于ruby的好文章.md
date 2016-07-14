@@ -1,0 +1,1 @@
+[一篇关于ruby的好文章](http://www.oschina.net/news/34942/10-reasons-not-to-use-ruby)
