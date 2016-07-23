@@ -1,0 +1,1 @@
+[yaml语言介绍](http://www.ruanyifeng.com/blog/2016/07/yaml.html)
