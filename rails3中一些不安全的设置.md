@@ -1,0 +1,1 @@
+[rails中不安全的一些设置](http://www.oschina.net/translate/rails-insecure-defaults)
