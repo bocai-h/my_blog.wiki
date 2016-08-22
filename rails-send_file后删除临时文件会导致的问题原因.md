@@ -1,0 +1,1 @@
+[send_file VS send_data](http://stackoverflow.com/questions/18232088/in-ruby-on-rails-after-send-file-method-delete-the-file-from-server)
