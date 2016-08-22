@@ -1,0 +1,1 @@
+[rails静态资源重复加载问题](http://blog.csdn.net/lissdy/article/details/52274344)
