@@ -1,0 +1,1 @@
+[Rack](http://stackoverflow.com/questions/848591/how-do-i-access-the-rack-environment-from-within-rails)
