@@ -1,0 +1,1 @@
+[why does rails need js runtime](http://chuanjin.me/2015/04/22/JS-runtime-in-Rails/)
