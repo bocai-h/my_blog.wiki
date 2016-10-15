@@ -1,0 +1,1 @@
+[mysql权限出错](http://blog.handone.com/index.php/archives/137)
