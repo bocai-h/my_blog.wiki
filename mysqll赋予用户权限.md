@@ -1,0 +1,1 @@
+[mysql赋予用户权限](http://blog.chinaunix.net/uid-9554532-id-2000700.html)
