@@ -1,0 +1,1 @@
+[nginx配置示例网站 非常好用方便](https://nginxconfig.io/)
