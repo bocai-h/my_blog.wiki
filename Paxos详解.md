@@ -1,0 +1,1 @@
+[Paxos详解](http://blog.jobbole.com/106327/)
