@@ -1,1 +1,3 @@
 [zeronet中文文档](https://reuixiy.github.io/technology/internet/zeronet/2017/09/01/first-exploration-of-the-zeronet.html)
+
+[zeronet文章](https://reuixiy.github.io/technology/internet/zeronet/2017/09/01/first-exploration-of-the-zeronet.html)
